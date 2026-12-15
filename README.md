@@ -3,7 +3,7 @@
 Secure web-based voting with **face recognition + liveness detection**, **device-bound fingerprint
 verification (WebAuthn)**, **secret ballots** and **AI-assisted fraud detection**.
 
-Final Year Project **FYP-F25-05**, Department of Software Engineering, The University of Lahore.
+Final Year Project **FYP-F25-05**, Department of Software Engineering.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
@@ -198,12 +198,6 @@ P-256 keys; they include seeded fuzzing of the JSON and query inputs.
   the mitigation in the [security review](docs/security-review.md).
 - Designed as a single-instance deployment (in-memory rate limiter).
 
-## Team
-
-- **Aisha Ishfaq** and **Zainab Noor**: developers
-- **Muhammad Rizwan Amin**: advisor
-
-Department of Software Engineering, The University of Lahore.
 
 ## Security
 
